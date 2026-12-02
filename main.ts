@@ -12,7 +12,7 @@ function checkGate(text: string): void {
   if (text.trim().length === 0) throw new Error("gate: empty entry");
   if (text.includes("\n") || text.includes("\r")) throw new Error("gate: must be one line");
   const chars = [...text].length;
-  if (chars < 1 || chars > 140) throw new Error(`gate: ${chars} chars, need 1-140`);
+  if (chars < 1 || chars > 200) throw new Error(`gate: ${chars} chars, need 1-200`);
 }
 
 function main(): void {
